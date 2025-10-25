@@ -1,0 +1,215 @@
+{
+    "type": "minecraft:multi_action",
+    "title": "Color Picker",
+    "can_close_with_escape": true,
+    "body": [
+        {
+            "type": "minecraft:plain_message",
+            "contents": "Pick your Locator Bar waypoint color."
+        }
+    ],
+    "columns": 3,
+    "actions": [
+        {
+            "label": {
+                "text": "Black",
+                "color": "black"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Black.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 1"
+            }
+        },
+        {
+            "label": {
+                "text": "Dark Blue",
+                "color": "dark_blue"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Dark Blue.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 2"
+            }
+        },
+        {
+            "label": {
+                "text": "Dark Green",
+                "color": "dark_green"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Dark Green.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 3"
+            }
+        },
+        {
+            "label": {
+                "text": "Dark Aqua",
+                "color": "dark_aqua"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Dark Aqua.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 4"
+            }
+        },
+        {
+            "label": {
+                "text": "Dark Red",
+                "color": "dark_red"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Dark Red.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 5"
+            }
+        },
+        {
+            "label": {
+                "text": "Dark Purple",
+                "color": "dark_purple"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Dark Purple.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 6"
+            }
+        },
+        {
+            "label": {
+                "text": "Gold",
+                "color": "gold"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Gold.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 7"
+            }
+        },
+        {
+            "label": {
+                "text": "Gray",
+                "color": "gray"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Gray.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 8"
+            }
+        },
+        {
+            "label": {
+                "text": "Dark Gray",
+                "color": "dark_gray"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Dark Gray.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 9"
+            }
+        },
+        {
+            "label": {
+                "text": "Blue",
+                "color": "blue"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Blue.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 10"
+            }
+        },
+        {
+            "label": {
+                "text": "Green",
+                "color": "green"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Green.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 11"
+            }
+        },
+        {
+            "label": {
+                "text": "Aqua",
+                "color": "aqua"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Aqua.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 12"
+            }
+        },
+        {
+            "label": {
+                "text": "Red",
+                "color": "red"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Red.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 13"
+            }
+        },
+        {
+            "label": {
+                "text": "Light Purple",
+                "color": "light_purple"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Light Purple.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 14"
+            }
+        },
+        {
+            "label": {
+                "text": "Yellow",
+                "color": "yellow"
+            },
+            "tooltip": "Sets your locator bar waypoint color to Yellow.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 15"
+            }
+        },
+        {
+            "label": {
+                "text": "White",
+                "color": "white"
+            },
+            "tooltip": "Sets your locator bar waypoint color to White.",
+            "width": 75,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 16"
+            }
+        },
+        {
+            "label": "Default",
+            "tooltip": "Resets your locator bar waypoint color to Default.",
+            "width": 150,
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger wp_color_set set 99"
+            }
+        }
+    ]
+}
